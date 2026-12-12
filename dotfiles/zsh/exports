@@ -2,6 +2,9 @@ export BUNDLER_EDITOR="code"
 export DOTHOME=~/dotfiles
 export ZSH=/Users/chris/.oh-my-zsh
 
+# Claude Code
+export PATH="$HOME/.local/bin:$PATH"
+
 # Go
 export GOPATH="${HOME}/.go"
 export GOROOT="$(brew --prefix golang)/libexec"
